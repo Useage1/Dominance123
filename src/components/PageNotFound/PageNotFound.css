@@ -1,0 +1,31 @@
+.page-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 2rem;
+  text-align: center;
+}
+
+.error-icon {
+  font-size: 6rem !important;
+  color: #f44336;
+  margin-bottom: 1rem;
+}
+
+.error-title {
+  font-weight: 600 !important;
+  margin-bottom: 1rem !important;
+  color: #333;
+}
+
+.error-message {
+  font-size: 1.125rem !important;
+  color: #666;
+  margin-bottom: 2rem !important;
+}
+
+.home-button {
+  margin-top: 1rem !important;
+}
